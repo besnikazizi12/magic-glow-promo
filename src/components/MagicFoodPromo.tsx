@@ -33,6 +33,7 @@ const MENU = [
     items: [
       { name: { SQ: "Tost", EN: "Toast", MK: "Тост" }, desc: { SQ: "(sallam, pule, kashkavall)", EN: "(salami, chicken, kashkaval)", MK: "(салама, пилешко, кашкавал)" }, price: "120" },
       { name: { SQ: "Tost Përshut", EN: "Ham Toast", MK: "Тост со шунка" }, desc: { SQ: "(kashkavall)", EN: "(kashkaval)", MK: "(кашкавал)" }, price: "160" },
+      { name: { SQ: "Magic Tost", EN: "Magic Toast", MK: "Меџик Тост" }, desc: { SQ: "(sallam, pule, proshut, kashkavall)", EN: "(salami, chicken, ham, kashkaval)", MK: "(салама, пилешко, шунка, кашкавал)" }, price: "180" },
     ],
   },
   {

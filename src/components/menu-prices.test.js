@@ -17,6 +17,7 @@ describe("Prices from the updated owner menu photo", () => {
     ["Pljeskavic Sharri", "280"],
     ["Tost", "120"],
     ["Tost Përshut", "160"],
+    ["Magic Tost", "180"],
   ];
 
   for (const [name, price] of updatedPrices) {
