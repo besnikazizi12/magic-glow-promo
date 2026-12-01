@@ -30,4 +30,10 @@ describe("Prices from the updated owner menu photo", () => {
     expect(qebap).toBeDefined();
     expect(qebap).not.toContain("+30");
   });
+
+  test("Qofte shtëpie priced at 330 den is removed from the shared menu", () => {
+    expect(prices.size).toBeGreaterThan(0);
+    expect(prices.has("Qofte shtëpie")).toBe(false);
+    expect([...prices.values()]).not.toContain("330");
+  });
 });

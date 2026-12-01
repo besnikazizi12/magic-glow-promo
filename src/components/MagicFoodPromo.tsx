@@ -21,7 +21,6 @@ const MENU = [
       { name: { SQ: "Magic Burger", EN: "Magic Burger", MK: "Меџик Бургер" }, desc: { SQ: "(proshut & kashkavall)", EN: "(ham & kashkaval)", MK: "(шунка и кашкавал)" }, price: "230" },
       { name: { SQ: "Suxhuk Burger", EN: "Sujuk Burger", MK: "Суџук Бургер" }, price: "140" },
       { name: { SQ: "Qebap", EN: "Kebab", MK: "Ќебап" }, price: "250/300" },
-      { name: { SQ: "Qofte shtëpie", EN: "Homemade Meatballs", MK: "Домашни ќофтиња" }, price: "330" },
       { name: { SQ: "Pljeskavic Sharri", EN: "Pljeskavica Sharri", MK: "Плескавица Шарри" }, price: "280" },
       { name: { SQ: "File Pule", EN: "Chicken Fillet", MK: "Пилешко филе" }, price: "170" },
       { name: { SQ: "File Pule Porcion", EN: "Chicken Fillet Plate", MK: "Порција пилешко филе" }, price: "200/300" },
